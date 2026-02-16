@@ -3,12 +3,12 @@
 **Actividad:** definir propuesta individual para el proyecto del curso
 
 ### Integrantes y enlaces
-- Elheim Oquendo: [Presentación](https://aulasvirtuales.udistrital.edu.co/mod/page/view.php?id=513297)
-- Brayan Vargas: [Presentación](#)
-- Andres Garzon: [Presentación](#)
+- Elheim Oquendo: [Presentación propuesta individual](https://udistritaleduco-my.sharepoint.com/:p:/g/personal/enoquendom_udistrital_edu_co/IQAqrR0jp4z-TZhIeV91ZiMyAVVdrZ6WSeyqWa_PsE5pRAY?e=NBBPRj)
+- Brayan Vargas: [Presentación propuesta individual](https://udistritaleduco-my.sharepoint.com/:p:/g/personal/afgarzonb_udistrital_edu_co/IQArtIZNVcthQqBpWkzPCxGRARYgPtby9EXPGWBZq895Sgo?e=GpVV9C)
+- Andres Garzon: [Presentación propuesta individual](#)
 
 **Actividad:** definir propuesta consolidada para el proyecto del curso  
-- Video propuesta de HandScript: [Video](https://www.youtube.com/watch?v=Zt9n8sXo2jE)
+- Video propuesta de HandScript: [Video](https://youtu.be/PM641ZalG9w)
 
 ---
 
@@ -27,7 +27,7 @@
 #### Integrantes
 | Apellido | Nombre | Usuario | Usuario GitHub |
 |---|---|---|---|
-| Oquendo | Elheim (Líder) | Eoquendom@udistrital.edu.co | Elheim99 |
-| Vargas | Brayan | bvargasv@udistrital.edu.co |  |
-| Garzón | Andrés | Afgarzonb@udistrital.edu.co | andresgarzonb |
+| Oquendo | Elheim (Líder) | eoquendom@udistrital.edu.co | Elheim99 |
+| Vargas | Brayan | bvargasv@udistrital.edu.co | vbrayan95ud |
+| Garzón | Andrés | afgarzonb@udistrital.edu.co | andresgarzonb |
 
