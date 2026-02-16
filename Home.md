@@ -4,7 +4,7 @@
 
 ### Integrantes y enlaces
 - Elheim Oquendo: [Presentación propuesta individual](https://udistritaleduco-my.sharepoint.com/:p:/g/personal/enoquendom_udistrital_edu_co/IQAqrR0jp4z-TZhIeV91ZiMyAVVdrZ6WSeyqWa_PsE5pRAY?e=NBBPRj)
-- Brayan Vargas:  [Presentación propuesta individual](#)
+- Brayan Vargas:  [Presentación propuesta individual](https://udistritaleduco-my.sharepoint.com/:p:/g/personal/bvargasv_udistrital_edu_co/IQBdtdaVBJqVSaFnojURVK7fAacS752zR8FbiZZ1b0o1WKw?e=Psto0z)
 - Andres Garzon: [Presentación propuesta individual](https://udistritaleduco-my.sharepoint.com/:p:/g/personal/afgarzonb_udistrital_edu_co/IQArtIZNVcthQqBpWkzPCxGRARYgPtby9EXPGWBZq895Sgo?e=GpVV9C)
 
 **Actividad:** definir propuesta consolidada para el proyecto del curso  
